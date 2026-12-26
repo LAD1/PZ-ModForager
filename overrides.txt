@@ -1,0 +1,2 @@
+# workshopID=ModID (for items Steam hides)
+2844685624=TryhonestyTiles
